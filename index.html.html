@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rifa Oficial - iPhone 14</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#141e30,#243b55);
+color:white;
+text-align:center;
+}
+
+header{
+background:black;
+padding:25px;
+font-size:28px;
+font-weight:bold;
+}
+
+.container{
+padding:30px;
+max-width:900px;
+margin:auto;
+}
+
+.iphone-img{
+width:100%;
+max-width:300px;
+height:auto;
+margin:20px auto;
+display:block;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+.price{
+font-size:26px;
+margin-bottom:20px;
+color:#00ffd0;
+font-weight:bold;
+}
+
+.pixbox{
+background:white;
+color:black;
+padding:25px;
+border-radius:12px;
+margin:20px auto;
+max-width:420px;
+box-shadow:0 8px 25px rgba(0,0,0,0.3);
+}
+
+.pixkey{
+font-size:13px;
+font-weight:bold;
+margin:10px 0;
+word-break:break-all;
+background:#f0f0f0;
+padding:12px;
+border-radius:5px;
+border:1px dashed #ccc;
+}
+
+button{
+padding:15px 28px;
+font-size:16px;
+background:#25D366;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+transition:0.2s;
+font-weight:bold;
+width:100%;
+}
+
+button:hover{
+transform:scale(1.05);
+background:#128C7E;
+}
+
+.numbers{
+display:grid;
+grid-template-columns:repeat(auto-fill,minmax(60px,1fr));
+gap:10px;
+margin-top:30px;
+}
+
+.number{
+background:white;
+color:black;
+padding:12px;
+border-radius:8px;
+cursor:pointer;
+font-weight:bold;
+transition:0.2s;
+font-size:14px;
+}
+
+.number:hover{
+background:#00ffd0;
+transform:scale(1.1);
+}
+
+.footer{
+margin-top:40px;
+padding:20px;
+font-size:14px;
+opacity:0.8;
+}
+
+a{
+text-decoration:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+🎉 RIFA OFICIAL IPHONE 14 🎉
+</header>
+
+<div class="container">
+
+<img class="iphone-img"
+src="https://m.media-amazon.com/images/I/61bK6PMOC3L._AC_SL1500_.jpg"
+alt="iPhone 14 Blue">
+
+<h2>📱 iPhone 14 - 128GB</h2>
+
+<div class="price">
+🎟 Valor por número: R$30
+</div>
+
+<div class="pixbox">
+
+<h3>💳 Pagamento via PIX</h3>
+
+<p>Chave PIX (Copie e Cole):</p>
+
+<div class="pixkey">
+a270b244-47e4-4dec-b10f-6e68b23ff386
+</div>
+
+<p>Após pagar, envie o comprovante:</p>
+
+<br>
+
+<a href="https://wa.me/5511959244768?text=Olá! Acabei de fazer o PIX da rifa e quero enviar o comprovante.">
+
+<button>
+Enviar comprovante no WhatsApp
+</button>
+
+</a>
+
+</div>
+
+<h3>Escolha seu número abaixo:</h3>
+
+<div class="numbers" id="numbers"></div>
+
+</div>
+
+<div class="footer">
+Sorteio realizado com base na Loteria Federal
+</div>
+
+<script>
+
+const container=document.getElementById("numbers")
+const meuWhatsapp="5511959244768"
+
+for(let i=1;i<=300;i++){
+
+let num=document.createElement("div")
+
+num.className="number"
+
+let numeroFormatado=i.toString().padStart(3,"0")
+
+num.innerHTML=numeroFormatado
+
+num.onclick=function(){
+
+let mensagem=encodeURIComponent(
+"Olá! Quero comprar o número "+numeroFormatado+" da rifa do iPhone 14. Como prossigo?"
+)
+
+window.open(
+"https://wa.me/"+meuWhatsapp+"?text="+mensagem
+)
+
+}
+
+container.appendChild(num)
+
+}
+
+</script>
+
+</body>
+</html>
